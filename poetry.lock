@@ -1221,14 +1221,14 @@ six = "*"
 
 [[package]]
 name = "prettyconf"
-version = "3.3.0"
+version = "4.0.0"
 description = "Separation of settings from code."
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.13"
 groups = ["main"]
 files = [
-    {file = "prettyconf-3.3.0-py3-none-any.whl", hash = "sha256:98a60bf96fb05312456cca8ab453337b1178743f70246666460b087df52116d5"},
-    {file = "prettyconf-3.3.0.tar.gz", hash = "sha256:ea3a3efbc0d3eb6cffbc66c4958412b187a073f42e2be39d67d1210151c6f62a"},
+    {file = "prettyconf-4.0.0-py3-none-any.whl", hash = "sha256:e89dcc73c635940d50d0faec0091406271ea85b863a3804284bae704eaaa792a"},
+    {file = "prettyconf-4.0.0.tar.gz", hash = "sha256:353890fc70c9bfbf5084c7af5673fb805c5d29b75bc5cdc794c10d08d464fd47"},
 ]
 
 [package.extras]
