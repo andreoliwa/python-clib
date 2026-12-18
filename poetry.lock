@@ -1221,18 +1221,20 @@ six = "*"
 
 [[package]]
 name = "prettyconf"
-version = "4.0.0"
+version = "4.2.0"
 description = "Separation of settings from code."
 optional = false
 python-versions = ">=3.13"
 groups = ["main"]
 files = [
-    {file = "prettyconf-4.0.0-py3-none-any.whl", hash = "sha256:e89dcc73c635940d50d0faec0091406271ea85b863a3804284bae704eaaa792a"},
-    {file = "prettyconf-4.0.0.tar.gz", hash = "sha256:353890fc70c9bfbf5084c7af5673fb805c5d29b75bc5cdc794c10d08d464fd47"},
+    {file = "prettyconf-4.2.0-py3-none-any.whl", hash = "sha256:9a0e412f6624ec4fd54c401c2c7463bb52c7832ff6cedbe0047582a06c9cc55d"},
+    {file = "prettyconf-4.2.0.tar.gz", hash = "sha256:13eecf9b99965fdbc995ecabe1174c09b106a0190d3be8301b1e88b6df942ca6"},
 ]
 
 [package.extras]
 aws = ["boto3 (>=1.28.0,<2.0.0)"]
+azure = ["azure-identity (>=1.15.0,<2.0.0)", "azure-keyvault-secrets (>=4.7.0,<5.0.0)"]
+google = ["google-cloud-secret-manager (>=2.20.0,<3.0.0)"]
 
 [[package]]
 name = "prompt-toolkit"
